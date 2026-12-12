@@ -1,0 +1,6 @@
+{
+  "name": "Asadullah — Tribute Film Studio",
+  "description": "Cinematic symbolic tribute documentary honoring Hazrat Ali (AS) with poetic verses, historical milestones, bilingual English and Urdu subtitles, generative voiceover, and 4K 16:9 & 9:16 Reels export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
